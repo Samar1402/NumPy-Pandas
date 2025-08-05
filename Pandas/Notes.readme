@@ -1,0 +1,13 @@
+                                     Pandas
+Pandas is an open source Pyhton Library used for data manipulation, analysis, cleaning.
+Functions:- 1. Reading and Writing data from files such as CSV, Excel, JSON, SQL, etc.
+            2. Filtering, Shorting and Transforming Data.
+            3. Handling missing data.
+            4. Merging and Joining datasets.
+
+Basic Data Structure in pandas
+-> Pandas provides two types of classes for handling Data
+1. Series-> It holds One-dimensional arrays data of any type 
+            such as: Integers, Stings, Python Objects etc. 
+2. DataFrame-> It is a Two-dimensional data Structure that holds data like a
+               Two-Dimensional array or a Table with rows and columns.
